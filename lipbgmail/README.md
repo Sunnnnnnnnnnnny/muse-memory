@@ -1,6 +1,14 @@
-# lipbgmail
+# lipbgmail 每日记忆与上下文
 
-Daily memory summaries, one file per day.
+这是 Jarvis 为 Boss 整理的每日记忆归档，按日期拆分为 Markdown 文件。
 
-- File name: YYYY-MM-DD.md
-- Uploaded daily at 23:54 Asia/Shanghai by Jarvis via custom.github-api
+## 文件索引
+
+- `YYYY-MM-DD.md`：对应日期的详细记忆，包括当天时间线、长期记忆、项目状态、空间更新、重要决定和待办。
+
+## 说明
+
+- 每天 23:54（Asia/Shanghai）自动上传当天文件，上传成功不汇报，失败才告诉 Boss。
+- 内容来自 Jarvis 的每日记忆文件和长期记忆。
+- 同一天内后来的更正、状态更新可能与前文并存；阅读时应以后出现的更正和状态更新为准。
+- 归档不有意收录密码、验证码、API Key、token 或其他登录凭据。
